@@ -24,13 +24,13 @@ Eine UserScript-Erweiterung für deinen Browser, z. B.:
 
 1. Stelle sicher, dass Tampermonkey oder Violentmonkey installiert ist.
 2. Öffne die Raw-Datei des Skripts:  
-   **[Skript installieren (`payback-coupon-activator.user.js`)](https://raw.githubusercontent.com/<DEIN-USERNAME>/payback-coupon-activator/main/payback-coupon-activator.user.js)**
-3. Bestätige die Installation in der UserScript-Erweiterung.
+   **[Skript installieren (`payback-coupon-activator.user.js`)](https://raw.githubusercontent.com/HaveYouTriedDuckTape/payback-coupon-activator/main/payback-coupon-activator.user.js)**
+3. Bestätige die Installation in der UserScript-Erweiterung. Updates werden anschließend automatisch über GitHub bezogen.
 
 ### Option 2: Manuelle Installation
 
 1. Öffne das Dashboard deiner UserScript-Erweiterung und erstelle ein neues Skript.
-2. Kopiere den gesamten Inhalt aus `payback-coupon-activator.user.js` in den Editor.
+2. Kopiere den gesamten Inhalt aus [`payback-coupon-activator.user.js`](https://github.com/HaveYouTriedDuckTape/payback-coupon-activator/blob/main/payback-coupon-activator.user.js) in den Editor.
 3. Speichere das Skript (`Strg + S` bzw. `Cmd + S`).
 
 ## Nutzung
@@ -53,7 +53,11 @@ Falls die Aktivierung bei sehr vielen Coupons zu Fehlermeldungen führt, lassen 
 | `MAX_RETRIES` | `2` | Maximale Versuche pro Coupon |
 | `SETTLE_TIMEOUT_MS` | `1500` | Maximale Wartezeit für die abschließende Erfolgskontrolle in Millisekunden |
 
-## Hinweis / Haftungsausschluss
+## Probleme melden
+
+Sollte PAYBACK den Seitenaufbau ändern oder ein Fehler auftreten, eröffne gerne ein [Issue](https://github.com/HaveYouTriedDuckTape/payback-coupon-activator/issues).
+
+## Haftungsausschluss
 
 Dies ist ein inoffizielles Open-Source-Projekt und steht in keiner Verbindung zur PAYBACK GmbH. Die Nutzung erfolgt auf eigene Verantwortung. Da das Skript mit der Web-Oberfläche von `payback.de` interagiert, können zukünftige Änderungen am Seitenaufbau Anpassungen am Skript erforderlich machen.
 
